@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 
 <head>
     <meta charset="UTF-8">
@@ -7,49 +7,66 @@
 
     <title>Marrakech Insider 🇲🇦</title>
 
+    <meta
+        name="description"
+        content="Discover Marrakech: places, prices, free spots, shopping, food, activities and personalized day planning."
+    >
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header class="hero">
+<!-- ======================================================
+     NAVBAR
+====================================================== -->
+
+<header class="hero" id="home">
 
     <nav class="navbar">
 
-        <div class="logo">
+        <a href="#home" class="logo">
             MARRAKECH <span>INSIDER</span>
-        </div>
+        </a>
 
         <div class="nav-links">
+
             <a href="#home">Home</a>
+
             <a href="#discover">Discover</a>
+
             <a href="#budget">Budget</a>
+
             <a href="#planner">My Day</a>
+
         </div>
 
         <div class="languages">
-            <button>FR</button>
-            <button>AR</button>
-            <button>EN</button>
+
+            <button type="button">FR</button>
+            <button type="button">AR</button>
+            <button type="button">EN</button>
+
         </div>
 
     </nav>
 
 
-    <div id="home" class="hero-content">
+    <div class="hero-content">
 
         <p class="hero-small">
-            BIENVENUE À MARRAKECH
+            WELCOME TO MARRAKECH
         </p>
 
         <h1>
-            Marrakech<br>
+            Marrakech
+            <br>
             <span>Feel the Magic.</span>
         </h1>
 
         <p class="hero-description">
-            Discover the Red City through its streets, gardens,
-            palaces, shopping spots, food and unforgettable experiences.
+            Discover the Red City through its streets, gardens, palaces,
+            shopping spots, food and unforgettable experiences.
         </p>
 
         <a href="#discover" class="hero-button">
@@ -64,890 +81,1500 @@
 <main>
 
 
-    <!-- INTRODUCTION -->
+<!-- ======================================================
+     INTRODUCTION
+====================================================== -->
 
-    <section class="introduction">
+<section class="introduction">
 
-        <p class="section-label">
-            🌴 WELCOME TO MARRAKECH
-        </p>
+    <p class="section-label">
+        🌴 WELCOME TO MARRAKECH
+    </p>
 
-        <h2>
-            A city that tells a story
-        </h2>
+    <h2>
+        A city that tells a story
+    </h2>
 
-        <p class="intro-text">
-            Here, every street has a story, every sunset has its own color,
-            and every corner hides a new experience.
-        </p>
+    <p class="intro-text">
+        Here, every street has a story, every sunset has its own color,
+        and every corner hides a new experience.
+    </p>
 
-        <p class="intro-text">
-            From the streets of the Medina to peaceful gardens,
-            from traditional palaces to modern shopping centers,
-            discover Marrakech your way and according to your budget.
-        </p>
+    <p class="intro-text">
+        From the streets of the Medina to peaceful gardens, from traditional
+        palaces to modern shopping centers, discover Marrakech your way
+        and according to your budget.
+    </p>
 
-        <div class="intro-keywords">
+    <div class="intro-keywords">
 
-            <span>🕌 DISCOVER</span>
-            <span>🍽️ TASTE</span>
-            <span>🌿 RELAX</span>
-            <span>🛍️ SHOP</span>
-            <span>✨ EXPERIENCE</span>
+        <span>🕌 DISCOVER</span>
+        <span>🍽️ TASTE</span>
+        <span>🌿 RELAX</span>
+        <span>🛍️ SHOP</span>
+        <span>✨ EXPERIENCE</span>
 
-        </div>
+    </div>
 
-    </section>
-
-
-    <!-- QUICK CATEGORIES -->
-
-    <section id="discover" class="categories-section">
-
-        <p class="section-label">
-            EXPLORE YOUR WAY
-        </p>
-
-        <h2>
-            What are you looking for?
-        </h2>
-
-        <div class="categories">
-
-            <button class="category-card">
-                <span>🕌</span>
-                <strong>Historic Places</strong>
-                <small>Palaces, monuments & Medina</small>
-            </button>
-
-            <button class="category-card">
-                <span>🌿</span>
-                <strong>Nature & Parks</strong>
-                <small>Gardens, walks & outdoor spots</small>
-            </button>
-
-            <button class="category-card">
-                <span>🛍️</span>
-                <strong>Shopping</strong>
-                <small>Malls, souks & modern shopping</small>
-            </button>
-
-            <button class="category-card">
-                <span>🍽️</span>
-                <strong>Food & Cafés</strong>
-                <small>Moroccan food & places to eat</small>
-            </button>
-
-            <button class="category-card">
-                <span>🎯</span>
-                <strong>Activities</strong>
-                <small>Things to do around Marrakech</small>
-            </button>
-
-            <button class="category-card">
-                <span>🆓</span>
-                <strong>Free Places</strong>
-                <small>Enjoy Marrakech on a small budget</small>
-            </button>
-
-        </div>
-
-    </section>
+</section>
 
 
-    <!-- PLACES -->
+<!-- ======================================================
+     DISCOVER CATEGORIES
+====================================================== -->
 
-    <section class="places-section">
+<section id="discover" class="categories-section">
 
-        <p class="section-label">
-            📍 PLACES TO KNOW
-        </p>
+    <p class="section-label">
+        EXPLORE YOUR WAY
+    </p>
 
-        <h2>
-            Marrakech Must-Sees
-        </h2>
+    <h2>
+        What are you looking for?
+    </h2>
 
-        <p class="section-description">
-            Real places, useful information and prices whenever they can
-            be verified from an official source.
-        </p>
+    <div class="categories">
 
+        <button class="category-card" type="button">
 
-        <div class="places-grid">
+            <span>🕌</span>
 
+            <strong>
+                Historic Places
+            </strong>
 
-            <!-- JEMAA EL-FNA -->
+            <small>
+                Palaces, monuments & Medina
+            </small>
 
-            <article class="place-card">
-
-                <img
-                    src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Maroc_Marrakech_Jemaa-el-Fna_Luc_Viatour.JPG"
-                    alt="Jemaa el-Fna Marrakech"
-                >
-
-                <div class="place-content">
-
-                    <div class="place-top">
-                        <span class="place-tag free-tag">
-                            FREE AREA
-                        </span>
-
-                        <span>
-                            📍 Medina
-                        </span>
-                    </div>
-
-                    <h3>
-                        Jemaa el-Fna
-                    </h3>
-
-                    <p>
-                        The famous square at the heart of Marrakech,
-                        surrounded by the Medina and traditional souks.
-                    </p>
-
-                    <div class="place-bottom">
-
-                        <strong>
-                            🆓 Square access
-                        </strong>
-
-                        <a href="#" class="details-button">
-                            Discover →
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
+        </button>
 
 
-            <!-- BAHIA -->
+        <button class="category-card" type="button">
 
-            <article class="place-card">
+            <span>🌿</span>
 
-                <img
-                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bahia_Palace%2C_Marrakech.jpg/1280px-Bahia_Palace%2C_Marrakech.jpg"
-                    alt="Bahia Palace Marrakech"
-                >
+            <strong>
+                Nature & Parks
+            </strong>
 
-                <div class="place-content">
+            <small>
+                Gardens, walks & outdoor spots
+            </small>
 
-                    <div class="place-top">
+        </button>
 
-                        <span class="place-tag">
-                            HISTORY
-                        </span>
 
-                        <span>
-                            📍 Medina
-                        </span>
+        <button class="category-card" type="button">
 
-                    </div>
+            <span>🛍️</span>
 
-                    <h3>
-                        Bahia Palace
-                    </h3>
+            <strong>
+                Shopping
+            </strong>
 
-                    <p>
-                        Historic palace with courtyards, gardens,
-                        zellige, marble and traditional Moroccan decoration.
-                    </p>
+            <small>
+                Malls, souks & modern shopping
+            </small>
 
-                    <div class="price-box">
-                        <strong>
-                            🇲🇦 Moroccan / Resident: 30 DH
-                        </strong>
+        </button>
 
-                        <strong>
-                            🌍 Foreigner: 100 DH
-                        </strong>
-                    </div>
 
-                    <div class="place-bottom">
+        <button class="category-card" type="button">
 
-                        <span>
-                            ⏰ 09:00 – 17:00
-                        </span>
+            <span>🍽️</span>
 
-                        <a href="#" class="details-button">
-                            Discover →
-                        </a>
+            <strong>
+                Food & Cafés
+            </strong>
 
-                    </div>
+            <small>
+                Moroccan food & places to eat
+            </small>
+
+        </button>
+
+
+        <button class="category-card" type="button">
+
+            <span>🎯</span>
+
+            <strong>
+                Activities
+            </strong>
+
+            <small>
+                Things to do around Marrakech
+            </small>
+
+        </button>
+
+
+        <button class="category-card" type="button">
+
+            <span>🆓</span>
+
+            <strong>
+                Free Places
+            </strong>
+
+            <small>
+                Enjoy Marrakech on a small budget
+            </small>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     PLACES TO VISIT
+====================================================== -->
+
+<section class="places-section">
+
+    <p class="section-label">
+        📍 PLACES TO KNOW
+    </p>
+
+    <h2>
+        Marrakech Must-Sees
+    </h2>
+
+    <p class="section-description">
+        Discover real Marrakech places, useful information,
+        approximate planning details and verified ticket information
+        whenever an official source is available.
+    </p>
+
+
+    <div class="places-grid">
+
+
+        <!-- JEMAA EL-FNA -->
+
+        <article class="place-card">
+
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Maroc_Marrakech_Jemaa-el-Fna_Luc_Viatour.JPG"
+                alt="Jemaa el-Fna Marrakech"
+                loading="lazy"
+            >
+
+            <div class="place-content">
+
+                <div class="place-top">
+
+                    <span class="place-tag free-tag">
+                        FREE AREA
+                    </span>
+
+                    <span>
+                        📍 Medina
+                    </span>
 
                 </div>
-
-            </article>
-
-
-            <!-- BADII -->
-
-            <article class="place-card">
-
-                <img
-                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/El_Badi_Palace%2C_Marrakech.jpg/1280px-El_Badi_Palace%2C_Marrakech.jpg"
-                    alt="Badii Palace Marrakech"
-                >
-
-                <div class="place-content">
-
-                    <div class="place-top">
-
-                        <span class="place-tag">
-                            HISTORY
-                        </span>
-
-                        <span>
-                            📍 Medina
-                        </span>
-
-                    </div>
-
-                    <h3>
-                        El Badi Palace
-                    </h3>
-
-                    <p>
-                        Discover the impressive ruins and architecture
-                        of one of Marrakech's historic palaces.
-                    </p>
-
-                    <div class="price-box">
-                        <strong>
-                            🇲🇦 Moroccan / Resident: 30 DH
-                        </strong>
-
-                        <strong>
-                            🌍 Foreigner: 100 DH
-                        </strong>
-                    </div>
-
-                    <div class="place-bottom">
-
-                        <span>
-                            ⏰ 09:00 – 17:00
-                        </span>
-
-                        <a href="#" class="details-button">
-                            Discover →
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- MENARA -->
-
-            <article class="place-card">
-
-                <img
-                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Menara_Gardens_Marrakech.jpg/1280px-Menara_Gardens_Marrakech.jpg"
-                    alt="Menara Gardens Marrakech"
-                >
-
-                <div class="place-content">
-
-                    <div class="place-top">
-
-                        <span class="place-tag nature-tag">
-                            NATURE
-                        </span>
-
-                        <span>
-                            📍 Marrakech
-                        </span>
-
-                    </div>
-
-                    <h3>
-                        Menara
-                    </h3>
-
-                    <p>
-                        A peaceful outdoor area known for its gardens,
-                        basin and the historic Menara Pavilion.
-                    </p>
-
-                    <div class="price-box">
-
-                        <strong>
-                            🇲🇦 Pavilion: 30 DH
-                        </strong>
-
-                        <strong>
-                            🌍 Foreigner: 60 DH
-                        </strong>
-
-                    </div>
-
-                    <div class="place-bottom">
-
-                        <span>
-                            🌿 Outdoor spot
-                        </span>
-
-                        <a href="#" class="details-button">
-                            Discover →
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- KOUTOUBIA -->
-
-            <article class="place-card">
-
-                <img
-                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Koutoubia_Mosque%2C_Marrakech.jpg/1280px-Koutoubia_Mosque%2C_Marrakech.jpg"
-                    alt="Koutoubia Mosque Marrakech"
-                >
-
-                <div class="place-content">
-
-                    <div class="place-top">
-
-                        <span class="place-tag">
-                            ICONIC
-                        </span>
-
-                        <span>
-                            📍 Medina
-                        </span>
-
-                    </div>
-
-                    <h3>
-                        Koutoubia
-                    </h3>
-
-                    <p>
-                        One of Marrakech's most recognizable landmarks,
-                        close to Jemaa el-Fna.
-                    </p>
-
-                    <div class="place-bottom">
-
-                        <strong>
-                            👀 Exterior sightseeing
-                        </strong>
-
-                        <a href="#" class="details-button">
-                            Discover →
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- MENARA MALL -->
-
-            <article class="place-card">
-
-                <img
-                    src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1200&q=85"
-                    alt="Shopping mall"
-                >
-
-                <div class="place-content">
-
-                    <div class="place-top">
-
-                        <span class="place-tag shopping-tag">
-                            SHOPPING
-                        </span>
-
-                        <span>
-                            📍 Marrakech
-                        </span>
-
-                    </div>
-
-                    <h3>
-                        Ménara Mall
-                    </h3>
-
-                    <p>
-                        A modern shopping destination where visitors
-                        can shop, eat and spend time indoors.
-                    </p>
-
-                    <div class="place-bottom">
-
-                        <strong>
-                            🆓 Mall access
-                        </strong>
-
-                        <a href="#" class="details-button">
-                            Discover →
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- FREE SECTION -->
-
-    <section class="free-section">
-
-        <div class="free-header">
-
-            <div>
-
-                <p class="section-label">
-                    🆓 LOW-BUDGET MARRAKECH
-                </p>
-
-                <h2>
-                    I have little or no budget.
-                    What can I do?
-                </h2>
-
-            </div>
-
-            <span class="big-icon">
-                💚
-            </span>
-
-        </div>
-
-
-        <div class="free-grid">
-
-            <div class="free-card">
-
-                <span>🕌</span>
 
                 <h3>
-                    Walk through the Medina
+                    Jemaa el-Fna
                 </h3>
 
                 <p>
-                    Explore the old streets, architecture and
-                    traditional atmosphere on foot.
+                    The famous square at the heart of Marrakech,
+                    surrounded by the Medina and traditional souks.
                 </p>
+
+                <div class="place-info-row">
+
+                    <strong>
+                        🆓 Square access
+                    </strong>
+
+                    <span>
+                        🌙 Great evening atmosphere
+                    </span>
+
+                </div>
+
+                <div class="place-actions">
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Jemaa+el-Fna+Marrakech"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        📍 View on Map
+                    </a>
+
+                    <a href="#planner">
+                        ✨ Add to my day
+                    </a>
+
+                </div>
 
             </div>
 
+        </article>
 
-            <div class="free-card">
 
-                <span>🌴</span>
+        <!-- JARDIN MAJORELLE -->
+
+        <article class="place-card">
+
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Jardin_Majorelle%2C_Marrakech.jpg/1280px-Jardin_Majorelle%2C_Marrakech.jpg"
+                alt="Jardin Majorelle Marrakech"
+                loading="lazy"
+            >
+
+            <div class="place-content">
+
+                <div class="place-top">
+
+                    <span class="place-tag nature-tag">
+                        GARDEN
+                    </span>
+
+                    <span>
+                        📍 Guéliz
+                    </span>
+
+                </div>
 
                 <h3>
-                    Enjoy outdoor spaces
+                    Jardin Majorelle
                 </h3>
 
                 <p>
-                    Look for public outdoor spots where you can
-                    walk, relax and enjoy Marrakech.
+                    A world-famous garden known for its plants,
+                    architecture and iconic blue details.
                 </p>
+
+                <div class="place-info-row">
+
+                    <strong>
+                        🎟️ Online booking
+                    </strong>
+
+                    <span>
+                        ⏰ Check official hours
+                    </span>
+
+                </div>
+
+                <div class="place-actions">
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Jardin+Majorelle+Marrakech"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        📍 View on Map
+                    </a>
+
+                    <a
+                        href="https://www.jardinmajorelle.com/en/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        🌐 Official Site
+                    </a>
+
+                </div>
 
             </div>
 
+        </article>
 
-            <div class="free-card">
 
-                <span>🌇</span>
+        <!-- BAHIA PALACE -->
+
+        <article class="place-card">
+
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bahia_Palace%2C_Marrakech.jpg/1280px-Bahia_Palace%2C_Marrakech.jpg"
+                alt="Bahia Palace Marrakech"
+                loading="lazy"
+            >
+
+            <div class="place-content">
+
+                <div class="place-top">
+
+                    <span class="place-tag">
+                        HISTORY
+                    </span>
+
+                    <span>
+                        📍 Medina
+                    </span>
+
+                </div>
 
                 <h3>
-                    Watch the sunset
+                    Bahia Palace
                 </h3>
 
                 <p>
-                    Find a public viewpoint and enjoy the colors
-                    of Marrakech at sunset.
+                    A historic palace with courtyards, gardens,
+                    zellige, marble and traditional Moroccan decoration.
                 </p>
+
+                <div class="price-box">
+
+                    <strong>
+                        🇲🇦 Moroccan / Resident: 30 DH
+                    </strong>
+
+                    <strong>
+                        🌍 Foreigner: 100 DH
+                    </strong>
+
+                </div>
+
+                <div class="place-info-row">
+
+                    <span>
+                        ⏰ 09:00 – 17:00
+                    </span>
+
+                    <span>
+                        🎟️ Official ticket
+                    </span>
+
+                </div>
+
+                <div class="place-actions">
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Bahia+Palace+Marrakech"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        📍 View on Map
+                    </a>
+
+                    <a
+                        href="https://e-services.minculture.gov.ma/en/tickets/palais-bahia"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        🎟️ Official Price
+                    </a>
+
+                </div>
 
             </div>
 
-        </div>
-
-    </section>
+        </article>
 
 
-    <!-- BUILD MY DAY -->
+        <!-- EL BADI -->
 
-    <section id="planner" class="planner-section">
+        <article class="place-card">
 
-        <div class="planner-header">
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/El_Badi_Palace%2C_Marrakech.jpg/1280px-El_Badi_Palace%2C_Marrakech.jpg"
+                alt="El Badi Palace Marrakech"
+                loading="lazy"
+            >
+
+            <div class="place-content">
+
+                <div class="place-top">
+
+                    <span class="place-tag">
+                        HISTORY
+                    </span>
+
+                    <span>
+                        📍 Medina
+                    </span>
+
+                </div>
+
+                <h3>
+                    El Badi Palace
+                </h3>
+
+                <p>
+                    Explore the impressive ruins and architecture
+                    of one of Marrakech's historic palaces.
+                </p>
+
+                <div class="price-box">
+
+                    <strong>
+                        🇲🇦 Moroccan / Resident: 30 DH
+                    </strong>
+
+                    <strong>
+                        🌍 Foreigner: 100 DH
+                    </strong>
+
+                </div>
+
+                <div class="place-info-row">
+
+                    <span>
+                        ⏰ 09:00 – 17:00
+                    </span>
+
+                    <span>
+                        🎟️ Official ticket
+                    </span>
+
+                </div>
+
+                <div class="place-actions">
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=El+Badi+Palace+Marrakech"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        📍 View on Map
+                    </a>
+
+                    <a
+                        href="https://e-services.minculture.gov.ma/en/tickets/palais-badii"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        🎟️ Official Price
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- MENARA -->
+
+        <article class="place-card">
+
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Menara_Gardens_Marrakech.jpg/1280px-Menara_Gardens_Marrakech.jpg"
+                alt="Menara Gardens Marrakech"
+                loading="lazy"
+            >
+
+            <div class="place-content">
+
+                <div class="place-top">
+
+                    <span class="place-tag nature-tag">
+                        NATURE
+                    </span>
+
+                    <span>
+                        📍 Marrakech
+                    </span>
+
+                </div>
+
+                <h3>
+                    Menara
+                </h3>
+
+                <p>
+                    A peaceful outdoor area known for its basin,
+                    gardens and historic Menara Pavilion.
+                </p>
+
+                <div class="price-box">
+
+                    <strong>
+                        🇲🇦 Pavilion: 30 DH
+                    </strong>
+
+                    <strong>
+                        🌍 Foreigner: 60 DH
+                    </strong>
+
+                </div>
+
+                <div class="place-info-row">
+
+                    <span>
+                        🌿 Outdoor area
+                    </span>
+
+                    <span>
+                        📸 Sunset idea
+                    </span>
+
+                </div>
+
+                <div class="place-actions">
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Menara+Gardens+Marrakech"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        📍 View on Map
+                    </a>
+
+                    <a
+                        href="https://e-services.minculture.gov.ma/en/tickets/pavillon-de-la-menara"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        🎟️ Official Price
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- KOUTOUBIA -->
+
+        <article class="place-card">
+
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Koutoubia_Mosque%2C_Marrakech.jpg/1280px-Koutoubia_Mosque%2C_Marrakech.jpg"
+                alt="Koutoubia Mosque Marrakech"
+                loading="lazy"
+            >
+
+            <div class="place-content">
+
+                <div class="place-top">
+
+                    <span class="place-tag">
+                        ICONIC
+                    </span>
+
+                    <span>
+                        📍 Medina
+                    </span>
+
+                </div>
+
+                <h3>
+                    Koutoubia
+                </h3>
+
+                <p>
+                    One of Marrakech's most recognizable landmarks,
+                    close to Jemaa el-Fna.
+                </p>
+
+                <div class="place-info-row">
+
+                    <strong>
+                        👀 Exterior sightseeing
+                    </strong>
+
+                    <span>
+                        📸 Great photo spot
+                    </span>
+
+                </div>
+
+                <div class="place-actions">
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Koutoubia+Mosque+Marrakech"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        📍 View on Map
+                    </a>
+
+                    <a href="#planner">
+                        ✨ Add to my day
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     FREE MARRAKECH
+====================================================== -->
+
+<section class="free-section">
+
+    <div class="free-header">
+
+        <div>
 
             <p class="section-label">
-                ✨ YOUR PERSONAL MARRAKECH
+                🆓 LOW-BUDGET MARRAKECH
             </p>
 
             <h2>
-                Build My Marrakech Day
+                I have little or no budget.
+                What can I do?
             </h2>
 
+        </div>
+
+        <span class="big-icon">
+            💚
+        </span>
+
+    </div>
+
+
+    <div class="free-grid">
+
+        <article class="free-card">
+
+            <span>🕌</span>
+
+            <h3>
+                Walk through the Medina
+            </h3>
+
             <p>
-                Tell us what you like and we'll help you create
-                a Marrakech day that fits you.
+                Explore the old streets, architecture and
+                traditional atmosphere on foot.
             </p>
 
-        </div>
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=Marrakech+Medina"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                📍 Open Map
+            </a>
+
+        </article>
 
 
-        <div class="planner-box">
+        <article class="free-card">
+
+            <span>🌴</span>
+
+            <h3>
+                Explore public outdoor spaces
+            </h3>
+
+            <p>
+                Look for public spaces where you can walk,
+                relax and enjoy the city without paying
+                an attraction ticket.
+            </p>
+
+        </article>
 
 
-            <div class="planner-question">
+        <article class="free-card">
+
+            <span>🌇</span>
+
+            <h3>
+                Watch the sunset
+            </h3>
+
+            <p>
+                Choose a public viewpoint or open area
+                and enjoy the colors of Marrakech at sunset.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     SHOPPING
+====================================================== -->
+
+<section class="shopping-section">
+
+    <p class="section-label">
+        🛍️ SHOPPING
+    </p>
+
+    <h2>
+        Modern & traditional shopping
+    </h2>
+
+    <div class="shopping-grid">
+
+
+        <!-- MENARA MALL -->
+
+        <article class="shopping-card">
+
+            <div class="shopping-icon">
+                🛍️
+            </div>
+
+            <div>
+
+                <span class="place-tag shopping-tag">
+                    MALL
+                </span>
 
                 <h3>
-                    ⏰ How much time do you have?
+                    Ménara Mall
                 </h3>
 
-                <div class="options">
+                <p>
+                    A modern shopping destination in Marrakech
+                    with shops, food and indoor spaces.
+                </p>
 
-                    <button>
-                        3 hours
-                    </button>
+                <div class="shopping-actions">
 
-                    <button>
-                        Half day
-                    </button>
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Menara+Mall+Marrakech"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        📍 View on Map
+                    </a>
 
-                    <button>
-                        Full day
-                    </button>
-
-                    <button>
-                        Day + night
-                    </button>
+                    <a
+                        href="https://www.menaramall.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        🌐 Official Site
+                    </a>
 
                 </div>
 
             </div>
 
+        </article>
 
-            <div class="planner-question">
+
+        <article class="shopping-card">
+
+            <div class="shopping-icon">
+                🧺
+            </div>
+
+            <div>
+
+                <span class="place-tag">
+                    TRADITIONAL
+                </span>
 
                 <h3>
-                    💰 What's your budget?
+                    Medina Souks
                 </h3>
 
-                <div class="options">
+                <p>
+                    Explore traditional shops, crafts, textiles,
+                    leather goods and Moroccan products.
+                </p>
 
-                    <button>
-                        🆓 0 DH
-                    </button>
+                <div class="shopping-actions">
 
-                    <button>
-                        💵 Under 100 DH
-                    </button>
-
-                    <button>
-                        💰 100–300 DH
-                    </button>
-
-                    <button>
-                        💎 300+ DH
-                    </button>
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Souks+Marrakech+Medina"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        📍 View on Map
+                    </a>
 
                 </div>
 
             </div>
 
+        </article>
 
-            <div class="planner-question">
 
-                <h3>
-                    ❤️ What do you enjoy?
-                </h3>
+    </div>
 
-                <div class="options">
+</section>
 
-                    <button>
-                        🕌 Culture
-                    </button>
 
-                    <button>
-                        🌿 Nature
-                    </button>
+<!-- ======================================================
+     FOOD & CAFÉS
+====================================================== -->
 
-                    <button>
-                        🛍️ Shopping
-                    </button>
+<section class="food-section">
 
-                    <button>
-                        🍽️ Food
-                    </button>
+    <p class="section-label">
+        🍽️ FOOD & CAFÉS
+    </p>
 
-                    <button>
-                        📸 Photos
-                    </button>
+    <h2>
+        Taste Marrakech
+    </h2>
 
-                    <button>
-                        🎯 Activities
-                    </button>
+    <p class="section-description">
+        Discover Moroccan food, cafés and rooftop experiences.
+        Prices can vary, so check each menu before ordering.
+    </p>
 
-                </div>
 
+    <div class="food-grid">
+
+
+        <article class="food-card">
+
+            <div class="food-emoji">
+                🍵
             </div>
 
+            <h3>
+                Moroccan Tea & Cafés
+            </h3>
 
-            <div class="planner-question">
+            <p>
+                Stop for Moroccan mint tea, coffee or a small snack
+                while exploring the Medina.
+            </p>
 
-                <h3>
-                    👥 Who are you travelling with?
-                </h3>
+            <span>
+                💰 Price depends on the café
+            </span>
 
-                <div class="options">
+        </article>
 
-                    <button>
-                        👤 Solo
-                    </button>
 
-                    <button>
-                        👫 Friends
-                    </button>
+        <article class="food-card">
 
-                    <button>
-                        👨‍👩‍👧 Family
-                    </button>
-
-                    <button>
-                        👩‍❤️‍👨 Couple
-                    </button>
-
-                </div>
-
+            <div class="food-emoji">
+                🍲
             </div>
 
+            <h3>
+                Moroccan Food
+            </h3>
 
-            <div class="planner-question">
+            <p>
+                Try classics such as couscous, tajine, harira
+                and Moroccan pastries.
+            </p>
 
-                <h3>
-                    🚶 How do you want to move around?
-                </h3>
+            <span>
+                💰 Price depends on the restaurant
+            </span>
 
-                <div class="options">
+        </article>
 
-                    <button>
-                        🚶 Walking
-                    </button>
 
-                    <button>
-                        🚕 Taxi
-                    </button>
+        <article class="food-card">
 
-                    <button>
-                        🚗 Car
-                    </button>
-
-                    <button>
-                        🚌 Public transport
-                    </button>
-
-                </div>
-
+            <div class="food-emoji">
+                🌇
             </div>
 
+            <h3>
+                Rooftop Experience
+            </h3>
 
-            <div class="planner-question">
+            <p>
+                Enjoy a drink or meal with a view over the Medina,
+                especially around sunset.
+            </p>
 
-                <h3>
-                    📍 Where are you staying?
-                </h3>
+            <span>
+                💰 Check the menu before ordering
+            </span>
 
-                <div class="options">
+        </article>
 
-                    <button>
-                        Medina
-                    </button>
+    </div>
 
-                    <button>
-                        Guéliz
-                    </button>
-
-                    <button>
-                        Hivernage
-                    </button>
-
-                    <button>
-                        Other
-                    </button>
-
-                </div>
-
-            </div>
+</section>
 
 
-            <button class="create-day">
-                ✨ CREATE MY MARRAKECH DAY
-            </button>
+<!-- ======================================================
+     ACTIVITIES
+====================================================== -->
 
-        </div>
+<section class="activities-section">
 
-    </section>
+    <p class="section-label">
+        🎯 EXPERIENCES
+    </p>
+
+    <h2>
+        What can you do?
+    </h2>
 
 
-    <!-- BUDGET -->
+    <div class="activities-grid">
 
-    <section id="budget" class="budget-section">
+        <article class="activity-card">
+
+            <span>🐪</span>
+
+            <h3>
+                Desert Experiences
+            </h3>
+
+            <p>
+                Discover outdoor experiences around Marrakech.
+                Choose according to your budget and available time.
+            </p>
+
+            <small>
+                💰 Prices vary
+            </small>
+
+        </article>
+
+
+        <article class="activity-card">
+
+            <span>📸</span>
+
+            <h3>
+                Photo Walk
+            </h3>
+
+            <p>
+                Explore colorful streets, architecture,
+                markets and beautiful viewpoints.
+            </p>
+
+            <small>
+                🆓 Can be planned with a walking route
+            </small>
+
+        </article>
+
+
+        <article class="activity-card">
+
+            <span>🛍️</span>
+
+            <h3>
+                Shopping Day
+            </h3>
+
+            <p>
+                Mix traditional souks with a modern shopping center
+                for a different Marrakech experience.
+            </p>
+
+            <small>
+                💰 Flexible budget
+            </small>
+
+        </article>
+
+
+        <article class="activity-card">
+
+            <span>🌿</span>
+
+            <h3>
+                Garden Day
+            </h3>
+
+            <p>
+                Combine a paid garden visit with free outdoor walking
+                and a relaxing café stop.
+            </p>
+
+            <small>
+                💰 Choose your attractions
+            </small>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     BUILD MY MARRAKECH DAY
+====================================================== -->
+
+<section id="planner" class="planner-section">
+
+    <div class="planner-header">
 
         <p class="section-label">
-            💰 PLAN SMART
+            ✨ YOUR PERSONAL MARRAKECH
         </p>
 
         <h2>
-            Marrakech according to your budget
+            Build My Marrakech Day
         </h2>
-
-        <div class="budget-grid">
-
-            <div class="budget-card">
-
-                <span>🆓</span>
-
-                <h3>
-                    0 – 100 DH
-                </h3>
-
-                <p>
-                    Walk, discover public areas, explore the Medina
-                    and choose affordable food and cafés.
-                </p>
-
-            </div>
-
-
-            <div class="budget-card">
-
-                <span>💰</span>
-
-                <h3>
-                    100 – 300 DH
-                </h3>
-
-                <p>
-                    Mix a cultural visit with food, cafés or
-                    another affordable experience.
-                </p>
-
-            </div>
-
-
-            <div class="budget-card">
-
-                <span>💎</span>
-
-                <h3>
-                    300+ DH
-                </h3>
-
-                <p>
-                    Discover more activities, restaurants and
-                    premium experiences.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- TIPS -->
-
-    <section class="tips-section">
-
-        <p class="section-label">
-            💡 USEFUL TIPS
-        </p>
-
-        <h2>
-            Before you visit
-        </h2>
-
-        <div class="tips-grid">
-
-            <div>
-                <span>💰</span>
-
-                <h3>
-                    Check the price
-                </h3>
-
-                <p>
-                    Ticket prices can change, so check the official
-                    source before visiting.
-                </p>
-            </div>
-
-
-            <div>
-                <span>📍</span>
-
-                <h3>
-                    Check the location
-                </h3>
-
-                <p>
-                    Plan nearby places together to save time
-                    during your day.
-                </p>
-            </div>
-
-
-            <div>
-                <span>📸</span>
-
-                <h3>
-                    Enjoy the moment
-                </h3>
-
-                <p>
-                    Marrakech is full of beautiful streets,
-                    architecture and views.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- FINAL CTA -->
-
-    <section class="final-section">
 
         <p>
-            YOUR MARRAKECH ADVENTURE STARTS HERE
+            Tell us what you like and we'll help you create
+            a Marrakech day that fits you.
+        </p>
+
+    </div>
+
+
+    <div class="planner-box">
+
+
+        <!-- TIME -->
+
+        <div class="planner-question">
+
+            <h3>
+                ⏰ How much time do you have?
+            </h3>
+
+            <div class="options">
+
+                <button type="button">
+                    3 hours
+                </button>
+
+                <button type="button">
+                    Half day
+                </button>
+
+                <button type="button">
+                    Full day
+                </button>
+
+                <button type="button">
+                    Day + night
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUDGET -->
+
+        <div class="planner-question">
+
+            <h3>
+                💰 What's your budget?
+            </h3>
+
+            <div class="options">
+
+                <button type="button">
+                    🆓 0 DH
+                </button>
+
+                <button type="button">
+                    💵 Under 100 DH
+                </button>
+
+                <button type="button">
+                    💰 100–300 DH
+                </button>
+
+                <button type="button">
+                    💎 300+ DH
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- INTERESTS -->
+
+        <div class="planner-question">
+
+            <h3>
+                ❤️ What do you enjoy?
+            </h3>
+
+            <div class="options">
+
+                <button type="button">
+                    🕌 Culture
+                </button>
+
+                <button type="button">
+                    🌿 Nature
+                </button>
+
+                <button type="button">
+                    🛍️ Shopping
+                </button>
+
+                <button type="button">
+                    🍽️ Food
+                </button>
+
+                <button type="button">
+                    📸 Photos
+                </button>
+
+                <button type="button">
+                    🎯 Activities
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- COMPANY -->
+
+        <div class="planner-question">
+
+            <h3>
+                👥 Who are you travelling with?
+            </h3>
+
+            <div class="options">
+
+                <button type="button">
+                    👤 Solo
+                </button>
+
+                <button type="button">
+                    👫 Friends
+                </button>
+
+                <button type="button">
+                    👨‍👩‍👧 Family
+                </button>
+
+                <button type="button">
+                    👩‍❤️‍👨 Couple
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- TRANSPORT -->
+
+        <div class="planner-question">
+
+            <h3>
+                🚶 How do you want to move around?
+            </h3>
+
+            <div class="options">
+
+                <button type="button">
+                    🚶 Walking
+                </button>
+
+                <button type="button">
+                    🚕 Taxi
+                </button>
+
+                <button type="button">
+                    🚗 Car
+                </button>
+
+                <button type="button">
+                    🚌 Public transport
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- LOCATION -->
+
+        <div class="planner-question">
+
+            <h3>
+                📍 Where are you staying?
+            </h3>
+
+            <div class="options">
+
+                <button type="button">
+                    Medina
+                </button>
+
+                <button type="button">
+                    Guéliz
+                </button>
+
+                <button type="button">
+                    Hivernage
+                </button>
+
+                <button type="button">
+                    Other
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="create-day"
+        >
+            ✨ CREATE MY MARRAKECH DAY
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     BUDGET
+====================================================== -->
+
+<section id="budget" class="budget-section">
+
+    <p class="section-label">
+        💰 PLAN SMART
+    </p>
+
+    <h2>
+        Marrakech according to your budget
+    </h2>
+
+
+    <div class="budget-grid">
+
+
+        <article class="budget-card">
+
+            <span>
+                🆓
+            </span>
+
+            <h3>
+                0 – 100 DH
+            </h3>
+
+            <p>
+                Walk, discover public areas, explore the Medina
+                and choose affordable food and cafés.
+            </p>
+
+        </article>
+
+
+        <article class="budget-card">
+
+            <span>
+                💰
+            </span>
+
+            <h3>
+                100 – 300 DH
+            </h3>
+
+            <p>
+                Mix a cultural visit with food, cafés
+                or another affordable experience.
+            </p>
+
+        </article>
+
+
+        <article class="budget-card">
+
+            <span>
+                💎
+            </span>
+
+            <h3>
+                300+ DH
+            </h3>
+
+            <p>
+                Discover more activities, restaurants
+                and premium experiences.
+            </p>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     USEFUL TIPS
+====================================================== -->
+
+<section class="tips-section">
+
+    <p class="section-label">
+        💡 USEFUL TIPS
+    </p>
+
+    <h2>
+        Before you visit
+    </h2>
+
+
+    <div class="tips-grid">
+
+
+        <article>
+
+            <span>
+                💰
+            </span>
+
+            <h3>
+                Check the price
+            </h3>
+
+            <p>
+                Ticket prices can change.
+                Check the official source before visiting.
+            </p>
+
+        </article>
+
+
+        <article>
+
+            <span>
+                📍
+            </span>
+
+            <h3>
+                Check the location
+            </h3>
+
+            <p>
+                Group places that are close to each other
+                to save time during your day.
+            </p>
+
+        </article>
+
+
+        <article>
+
+            <span>
+                📸
+            </span>
+
+            <h3>
+                Enjoy the moment
+            </h3>
+
+            <p>
+                Marrakech is full of beautiful streets,
+                architecture and views.
+            </p>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     SOURCES / PRICE NOTE
+====================================================== -->
+
+<section class="sources-section">
+
+    <div class="sources-box">
+
+        <p class="section-label">
+            ℹ️ INFORMATION
         </p>
 
         <h2>
-            Marrakech is waiting for you. ❤️
+            Prices & information
         </h2>
 
-        <a href="#planner">
-            BUILD MY DAY →
-        </a>
+        <p>
+            Prices shown on this website can change.
+            For ticketed monuments, always check the official source
+            before your visit.
+        </p>
 
-    </section>
+        <div class="source-links">
+
+            <a
+                href="https://e-services.minculture.gov.ma/en/tickets/palais-bahia"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Bahia Palace — Official
+            </a>
+
+            <a
+                href="https://e-services.minculture.gov.ma/en/tickets/palais-badii"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Badii Palace — Official
+            </a>
+
+            <a
+                href="https://e-services.minculture.gov.ma/en/tickets/pavillon-de-la-menara"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Menara Pavilion — Official
+            </a>
+
+            <a
+                href="https://www.jardinmajorelle.com/en/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Jardin Majorelle — Official
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     FINAL CTA
+====================================================== -->
+
+<section class="final-section">
+
+    <p>
+        YOUR MARRAKECH ADVENTURE STARTS HERE
+    </p>
+
+    <h2>
+        Marrakech is waiting for you. ❤️
+    </h2>
+
+    <a href="#planner">
+        BUILD MY DAY →
+    </a>
+
+</section>
 
 
 </main>
 
+
+<!-- ======================================================
+     FOOTER
+====================================================== -->
 
 <footer>
 
@@ -961,10 +1588,21 @@
 
     <div class="footer-links">
 
-        <a href="#home">Home</a>
-        <a href="#discover">Discover</a>
-        <a href="#budget">Budget</a>
-        <a href="#planner">My Day</a>
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#discover">
+            Discover
+        </a>
+
+        <a href="#budget">
+            Budget
+        </a>
+
+        <a href="#planner">
+            My Day
+        </a>
 
     </div>
 
