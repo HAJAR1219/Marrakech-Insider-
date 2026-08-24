@@ -1,0 +1,747 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f8f3ed;
+    color: #2f241f;
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVBAR + HERO
+========================= */
+
+.hero {
+    min-height: 760px;
+    position: relative;
+    color: white;
+    background:
+        linear-gradient(
+            rgba(43, 25, 18, 0.48),
+            rgba(43, 25, 18, 0.60)
+        ),
+        url("https://upload.wikimedia.org/wikipedia/commons/7/7f/Maroc_Marrakech_Jemaa-el-Fna_Luc_Viatour.JPG");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    width: 100%;
+    padding: 28px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    font-weight: 400;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.65;
+}
+
+.languages {
+    display: flex;
+    gap: 6px;
+}
+
+.languages button {
+    border: 1px solid rgba(255,255,255,0.5);
+    background: rgba(255,255,255,0.12);
+    color: white;
+    border-radius: 20px;
+    padding: 7px 11px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.languages button:hover {
+    background: white;
+    color: #2f241f;
+}
+
+.hero-content {
+    width: min(900px, 90%);
+    margin: auto;
+    text-align: center;
+    padding: 60px 20px 120px;
+}
+
+.hero-small {
+    font-size: 13px;
+    letter-spacing: 5px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(54px, 8vw, 100px);
+    line-height: 0.95;
+    font-weight: 800;
+    margin-bottom: 28px;
+}
+
+.hero h1 span {
+    font-style: italic;
+    font-weight: 400;
+}
+
+.hero-description {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.92);
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 34px;
+    padding: 15px 28px;
+    border-radius: 30px;
+    background: #c96f3f;
+    color: white;
+    text-decoration: none;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    transform: translateY(-3px);
+}
+
+/* =========================
+   GENERAL
+========================= */
+
+main section {
+    width: 100%;
+}
+
+.introduction,
+.categories-section,
+.places-section,
+.budget-section,
+.tips-section {
+    padding: 90px 7%;
+}
+
+.section-label {
+    color: #b86135;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.introduction {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.introduction h2,
+.categories-section h2,
+.places-section h2,
+.free-section h2,
+.planner-section h2,
+.budget-section h2,
+.tips-section h2 {
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.intro-text {
+    max-width: 760px;
+    margin: 10px auto;
+    color: #6e6259;
+    font-size: 17px;
+}
+
+.intro-keywords {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.intro-keywords span {
+    background: white;
+    border: 1px solid #eadfd4;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* =========================
+   CATEGORIES
+========================= */
+
+.categories-section {
+    background: #eee3d8;
+    text-align: center;
+}
+
+.categories {
+    margin-top: 45px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.category-card {
+    border: none;
+    background: #fffaf6;
+    padding: 28px 22px;
+    border-radius: 22px;
+    cursor: pointer;
+    text-align: left;
+    box-shadow: 0 8px 28px rgba(57, 36, 25, 0.06);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+}
+
+.category-card span {
+    display: block;
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.category-card strong {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.category-card small {
+    color: #7b6e66;
+    font-size: 14px;
+}
+
+/* =========================
+   PLACES
+========================= */
+
+.places-section {
+    text-align: center;
+    background: #fbf8f4;
+}
+
+.section-description {
+    max-width: 720px;
+    margin: 0 auto;
+    color: #756960;
+}
+
+.places-grid {
+    margin-top: 48px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    text-align: left;
+}
+
+.place-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(60, 35, 20, 0.08);
+    transition: 0.35s;
+}
+
+.place-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 45px rgba(60, 35, 20, 0.13);
+}
+
+.place-card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    display: block;
+}
+
+.place-content {
+    padding: 24px;
+}
+
+.place-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: center;
+    color: #7d7169;
+    font-size: 13px;
+}
+
+.place-tag {
+    display: inline-block;
+    background: #f5e6dc;
+    color: #9a5130;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.free-tag {
+    background: #e0f1e5;
+    color: #317346;
+}
+
+.nature-tag {
+    background: #e5f0e0;
+    color: #4f7646;
+}
+
+.shopping-tag {
+    background: #eee5f5;
+    color: #745184;
+}
+
+.place-content h3 {
+    font-size: 29px;
+    margin: 17px 0 12px;
+}
+
+.place-content > p {
+    color: #6f655e;
+}
+
+.price-box {
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 15px;
+    background: #faf2eb;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 13px;
+}
+
+.place-bottom {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    font-size: 13px;
+    color: #736860;
+}
+
+.details-button {
+    text-decoration: none;
+    color: #b65b30;
+    font-weight: 800;
+}
+
+/* =========================
+   FREE SECTION
+========================= */
+
+.free-section {
+    padding: 90px 7%;
+    background: #294236;
+    color: white;
+}
+
+.free-header {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.free-header .section-label {
+    color: #d9c89e;
+}
+
+.free-header h2 {
+    max-width: 750px;
+}
+
+.big-icon {
+    font-size: 72px;
+}
+
+.free-grid {
+    margin-top: 45px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.free-card {
+    padding: 28px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 22px;
+}
+
+.free-card span {
+    font-size: 35px;
+}
+
+.free-card h3 {
+    margin: 16px 0 10px;
+    font-size: 21px;
+}
+
+.free-card p {
+    color: rgba(255,255,255,0.76);
+}
+
+/* =========================
+   PLANNER
+========================= */
+
+.planner-section {
+    padding: 100px 7%;
+    background: #ead4c4;
+}
+
+.planner-header {
+    max-width: 800px;
+    margin-bottom: 45px;
+}
+
+.planner-header p:last-child {
+    color: #6e5f55;
+    font-size: 17px;
+}
+
+.planner-box {
+    background: #fffaf6;
+    border-radius: 28px;
+    padding: 35px;
+    box-shadow: 0 12px 40px rgba(60, 35, 20, 0.08);
+}
+
+.planner-question {
+    padding: 28px 0;
+    border-bottom: 1px solid #eadfd4;
+}
+
+.planner-question:last-of-type {
+    border-bottom: none;
+}
+
+.planner-question h3 {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.options button {
+    border: 1px solid #ddcfc2;
+    background: white;
+    color: #3f342d;
+    padding: 11px 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.options button:hover {
+    background: #b86135;
+    border-color: #b86135;
+    color: white;
+}
+
+.create-day {
+    width: 100%;
+    margin-top: 28px;
+    padding: 17px;
+    border: none;
+    border-radius: 30px;
+    background: #b86135;
+    color: white;
+    font-weight: 800;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.create-day:hover {
+    transform: translateY(-2px);
+}
+
+/* =========================
+   BUDGET
+========================= */
+
+.budget-section {
+    text-align: center;
+    background: #f7f1eb;
+}
+
+.budget-grid {
+    margin-top: 45px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.budget-card {
+    background: white;
+    padding: 32px;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(60, 35, 20, 0.06);
+}
+
+.budget-card span {
+    font-size: 38px;
+}
+
+.budget-card h3 {
+    margin: 14px 0;
+    font-size: 25px;
+}
+
+.budget-card p {
+    color: #746961;
+}
+
+/* =========================
+   TIPS
+========================= */
+
+.tips-section {
+    background: #fffaf6;
+    text-align: center;
+}
+
+.tips-grid {
+    margin-top: 45px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.tips-grid > div {
+    background: white;
+    padding: 30px;
+    border-radius: 22px;
+    box-shadow: 0 8px 24px rgba(60, 35, 20, 0.06);
+}
+
+.tips-grid span {
+    font-size: 36px;
+}
+
+.tips-grid h3 {
+    margin: 15px 0 10px;
+}
+
+.tips-grid p {
+    color: #746961;
+}
+
+/* =========================
+   FINAL SECTION
+========================= */
+
+.final-section {
+    padding: 110px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(
+            rgba(50, 25, 17, 0.65),
+            rgba(50, 25, 17, 0.65)
+        ),
+        url("https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Koutoubia_Mosque%2C_Marrakech.jpg/1280px-Koutoubia_Mosque%2C_Marrakech.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.final-section p {
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.final-section h2 {
+    font-size: clamp(38px, 6vw, 68px);
+    margin: 18px 0 28px;
+}
+
+.final-section a {
+    display: inline-block;
+    color: #2f241f;
+    background: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 45px 20px;
+    text-align: center;
+    background: #221915;
+    color: white;
+}
+
+.footer-logo {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+footer > p {
+    margin-top: 10px;
+    color: rgba(255,255,255,0.65);
+}
+
+.footer-links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+.copyright {
+    margin-top: 25px !important;
+    font-size: 12px;
+    opacity: 0.45;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 950px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .categories,
+    .free-grid,
+    .budget-grid,
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .places-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .hero {
+        min-height: 700px;
+    }
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .hero-content {
+        padding-bottom: 80px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .introduction,
+    .categories-section,
+    .places-section,
+    .free-section,
+    .planner-section,
+    .budget-section,
+    .tips-section {
+        padding: 65px 5%;
+    }
+
+    .categories,
+    .free-grid,
+    .budget-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-box {
+        padding: 22px;
+    }
+
+    .place-card img {
+        height: 245px;
+    }
+
+    .free-header {
+        align-items: flex-start;
+    }
+
+    .big-icon {
+        font-size: 48px;
+    }
+
+    .place-content h3 {
+        font-size: 25px;
+    }
+}
